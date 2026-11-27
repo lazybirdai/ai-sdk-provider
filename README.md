@@ -8,7 +8,7 @@
 npm install @lazybirdai/ai-sdk-provider ai
 ```
 
-Create an API key in [Lazybird Studio](https://lazybird.app) settings and set it as `LAZYBIRD_API_KEY`. The free plan includes 10,000 characters a month.
+Create an API key in [Lazybird Studio](https://lazybird.app) settings and set it as `LAZYBIRD_API_KEY`. The free plan includes 3,000 characters to start, no card needed.
 
 ## Usage
 
