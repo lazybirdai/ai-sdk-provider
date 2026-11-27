@@ -1,7 +1,7 @@
 {
   "name": "@lazybirdai/ai-sdk-provider",
-  "version": "0.1.2",
-  "description": "Lazybird text to speech provider for the Vercel AI SDK: 500+ voices in 150+ languages, voice cloning and SSML.",
+  "version": "0.1.3",
+  "description": "Lazybird text to speech provider for the Vercel AI SDK: realistic voices in 80 languages, voice cloning, voice design and SSML.",
   "license": "MIT",
   "author": "Lazybird <elyssia@lazybird.app>",
   "homepage": "https://lazybird.app/text-to-speech-api",

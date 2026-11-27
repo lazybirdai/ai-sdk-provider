@@ -1,6 +1,6 @@
 # Lazybird provider for the AI SDK
 
-[Lazybird](https://lazybird.app) text to speech for the [Vercel AI SDK](https://ai-sdk.dev): 500+ voices in 150+ languages and accents, your own cloned and designed voices, and SSML for pauses and pronunciation.
+[Lazybird](https://lazybird.app) text to speech for the [Vercel AI SDK](https://ai-sdk.dev): realistic voices in 80 languages, your own cloned and designed voices, and SSML for pauses and pronunciation.
 
 ## Setup
 
